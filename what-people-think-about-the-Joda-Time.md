@@ -12,4 +12,12 @@ It aims to provide a viable alternative for Java.Util.date and in other to appre
 
 However, it is important to note that Java 8 was release with a need date/time API which is believed to be much more similar to Joda time.
 
+The library is not without fault as there seems to be some performance bugs and there is a reported bug in the timezone offset calculation as explained in this article 
+http://java-performance.info/joda-time-performance/.
+
+**About the specification**
+The project specifiaction seems to be adequately done with proper documentation  of methods, classes and with users guides showing how to use the library. 
+***
+
+
  
